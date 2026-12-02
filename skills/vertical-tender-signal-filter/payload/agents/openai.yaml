@@ -1,0 +1,20 @@
+version: "3.1.1"
+display_name: "行业标探｜垂直标讯筛选师"
+display_name_en: "Vertical Tender Signal Filter"
+short_description: "按行业与产品细分词筛选标讯，展示匹配依据及原文，不把关键词命中当作确定商机"
+description: "按用户指定行业、产品或服务细分词筛选采购意向、招标与中标公告，先给近30天第1页候选，保留原文并解释命中依据；分析默认近6个月，不把关键词命中当作确定商机或全行业覆盖。"
+default_prompt: "使用 $vertical-tender-signal-filter 按我指定的行业或产品细分词找标讯，默认近30天第1页；说明命中依据、公告阶段、原文和筛选边界，不把关键词命中等同于有效商机。"
+examples_zh:
+  - "筛选江苏近30天的光伏逆变器招标与采购意向，先看第1页，标出命中词、公告类型、日期和原文链接。"
+  - "找全国近30天医院污水处理设备相关招标，区分设备采购、工程施工和运维服务，说明边界案例。"
+  - "分析广东近6个月工业机器人相关招中标公告，按公告类型和细分产品归类，披露样本范围、去重口径和金额定义。"
+examples_en:
+  - "Filter solar-inverter tenders and procurement intentions in Jiangsu from the past 30 days. Start with page one and show matched terms, notice type, date and source link."
+  - "Find hospital wastewater-treatment equipment notices nationwide from the past 30 days. Separate equipment procurement, construction and operation services, and explain borderline matches."
+  - "Analyze industrial-robot tender and award notices in Guangdong from the past six months. Classify by notice type and product niche, and disclose sample scope, deduplication and amount definitions."
+interface:
+  display_name: "行业标探｜垂直标讯筛选师"
+  short_description: "按行业与产品细分词筛选标讯，展示匹配依据及原文，不把关键词命中当作确定商机"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $vertical-tender-signal-filter 按我指定的行业或产品细分词找标讯，默认近30天第1页；说明命中依据、公告阶段、原文和筛选边界，不把关键词命中等同于有效商机。"
